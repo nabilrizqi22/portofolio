@@ -1,0 +1,161 @@
+@import 'tailwindcss' source('../');
+
+@theme {
+  --color-ink: #0b2019;
+  --color-lime: #d2f55a;
+  --color-paper: #f2f2ef;
+  --color-snow: #f2f6f4;
+  --color-teal: #0f7b66;
+  --color-mint: #dcf1e9;
+  --color-muted: #4a635c;
+  --color-body: #2f4640;
+  --color-soft: #35504a;
+  --color-line: #cbd6d1;
+  --color-pine: #28463e;
+  --color-moss: #4a6b62;
+  --color-fog: #b9cbc4;
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  /* Ukuran teks tidak mengubah jarak baris, kecuali diberi leading-* */
+  --text-xs--line-height: inherit;
+  --text-sm--line-height: inherit;
+  --text-base--line-height: inherit;
+
+  --breakpoint-*: initial;
+  --breakpoint-xs: 600px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 820px;
+  --breakpoint-lg: 960px;
+  --breakpoint-xl: 1000px;
+
+  --spacing-gutter: clamp(20px, 5vw, 48px);
+  --spacing-section: clamp(64px, 9vw, 104px);
+
+  --ease-halus: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-geser: cubic-bezier(0.3, 0.8, 0.3, 1);
+
+  --animate-naik: naik 0.8s var(--ease-halus) both;
+  --animate-pudar: pudar 0.25s ease both;
+  --animate-apung: apung 6s ease-in-out infinite;
+  --animate-jalan: jalan 34s linear infinite;
+  /* backwards: setelah selesai, efek hover kembali berlaku */
+  --animate-kata: kata 0.7s var(--ease-halus) backwards;
+  --animate-pil: pil 0.55s var(--ease-halus) backwards;
+  --animate-sapu: sapu 0.8s var(--ease-halus) 0.55s backwards;
+
+  @keyframes naik {
+    from { opacity: 0; transform: translateY(26px); }
+  }
+  @keyframes pudar {
+    from { opacity: 0; }
+  }
+  @keyframes apung {
+    0%, 100% { transform: translateY(0) rotate(var(--r, 0)); }
+    50% { transform: translateY(-12px) rotate(var(--r, 0)); }
+  }
+  @keyframes kata {
+    from { opacity: 0; transform: translateY(0.55em) rotate(3deg); }
+  }
+  @keyframes pil {
+    from { opacity: 0; transform: translateY(14px) scale(0.85); }
+  }
+  @keyframes sapu {
+    from { background-size: 0% 100%; }
+  }
+  @keyframes jalan {
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+  body {
+    overflow-x: hidden;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: clamp(16px, 1.2vw + 12px, 17px);
+    line-height: 1.65;
+  }
+  /* Tidak menyisakan satu kata sendirian di baris terakhir */
+  p, li, figcaption {
+    text-wrap: pretty;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  @media print {
+    * { print-color-adjust: exact; }
+    h2 { break-after: avoid; }
+  }
+}
+
+@utility wadah {
+  position: relative;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-inline: var(--spacing-gutter);
+}
+
+/* Deskripsi rata kiri dan kanan */
+@utility rata {
+  text-align: justify;
+  text-wrap: wrap;
+  hyphens: auto;
+}
+
+/* Animasi yang mengikuti posisi gulir. Browser yang belum mendukung menampilkan halaman tanpa efek ini. */
+@keyframes gulir-topo {
+  from { transform: translateY(-7%); }
+  to { transform: translateY(7%); }
+}
+@keyframes gulir-media {
+  from { opacity: 0.4; transform: scale(0.9); }
+}
+@keyframes gulir-maju {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@utility gulir-topo {
+  @supports (animation-timeline: view()) {
+    @media screen and (prefers-reduced-motion: no-preference) {
+      animation: gulir-topo linear both;
+      animation-timeline: view();
+    }
+  }
+}
+@utility gulir-media {
+  @supports (animation-timeline: view()) {
+    @media screen and (prefers-reduced-motion: no-preference) {
+      animation: gulir-media linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+@utility gulir-maju {
+  transform: scaleX(0);
+  transform-origin: left;
+  @supports (animation-timeline: scroll()) {
+    animation: gulir-maju linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
+@utility judul {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}

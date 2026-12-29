@@ -1,0 +1,544 @@
+{
+  "umum": {
+    "nama": "Nabil Rizqi",
+    "email": "nabilrizqi22@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nabilrizqi/",
+    "whatsapp": "",
+    "cv": "",
+    "lokasi": {
+      "id": "Kolaka, Sulawesi Tenggara",
+      "en": "Kolaka, Southeast Sulawesi, Indonesia"
+    }
+  },
+  "pembuka": {
+    "label": "Business Analyst · Power BI · Fullstack",
+    "judul": {
+      "id": "Saya bantu tim bisnis dan tim IT supaya",
+      "en": "I help business teams and IT teams"
+    },
+    "sorot": {
+      "id": "saling paham.",
+      "en": "understand each other."
+    },
+    "teks": {
+      "id": "Delapan tahun di IT: enam tahun menulis kode sebagai fullstack developer, kini mengelola aplikasi dan integrasi sistem di PT Vale Indonesia. Saya menulis dokumen kebutuhan yang jelas dan membangun dashboard yang enak dipakai.",
+      "en": "Eight years in IT: six writing code as a fullstack developer, now managing applications and system integration at PT Vale Indonesia. I write clear requirements documents and build dashboards that are pleasant to use."
+    },
+    "tombol_kontak": {
+      "id": "Ngobrol soal proyekmu",
+      "en": "Talk about your project"
+    },
+    "tombol_proyek": {
+      "id": "Lihat proyek",
+      "en": "See my projects"
+    },
+    "label_melayang": [
+      "Requirement",
+      "BRD",
+      "Power BI",
+      "UAT",
+      "Go-live"
+    ]
+  },
+  "angka": [
+    {
+      "nilai": "8+",
+      "label": {
+        "id": "tahun di dunia IT",
+        "en": "years in IT"
+      }
+    },
+    {
+      "nilai": "6",
+      "label": {
+        "id": "tahun jadi fullstack developer",
+        "en": "years as a fullstack developer"
+      }
+    },
+    {
+      "nilai": "5",
+      "label": {
+        "id": "proyek korporat di bawah ini",
+        "en": "corporate projects below"
+      }
+    }
+  ],
+  "tentang": {
+    "judul": {
+      "id": "Sedikit tentang saya",
+      "en": "A little about me"
+    },
+    "pekerjaan": [
+      {
+        "periode": {
+          "id": "Februari 2025 – sekarang",
+          "en": "February 2025 – present"
+        },
+        "jabatan": {
+          "id": "IT Application Support & Maintenance",
+          "en": ""
+        },
+        "perusahaan": {
+          "id": "PT Vale Indonesia Tbk · Kolaka, Sulawesi Tenggara",
+          "en": "PT Vale Indonesia Tbk · Kolaka, Southeast Sulawesi"
+        },
+        "poin": {
+          "id": [
+            "Memegang change request dan permintaan aplikasi baru, mulai dari memahami kebutuhan pengguna sampai perubahannya siap dipakai.",
+            "Bekerja bersama konsultan ERP/SAP dalam implementasi ERP, supaya kebutuhan pengguna dan rancangan sistemnya tetap sejalan.",
+            "Mengoordinasikan integrasi proses dan data antara ERP, aplikasi non-ERP, database, dan sistem IT-OT, sehingga data bisa mengalir antar sistem.",
+            "Menyusun laporan manajemen, laporan KPI, dan dokumentasi proyek yang mudah dibaca, baik oleh tim teknis maupun manajemen."
+          ],
+          "en": [
+            "Handle change requests and new application requests, from understanding what users need to having the change ready to use.",
+            "Work with ERP/SAP consultants on the ERP implementation, keeping user needs and the system design aligned.",
+            "Coordinate process and data integration between ERP, non-ERP applications, databases, and IT-OT systems, so data can flow from one system to another.",
+            "Prepare management reports, KPI reports, and project documentation that both technical teams and management can read easily."
+          ]
+        }
+      },
+      {
+        "periode": {
+          "id": "Oktober 2018 · 6 tahun",
+          "en": "October 2018 · 6 years"
+        },
+        "jabatan": {
+          "id": "Fullstack Web Developer",
+          "en": ""
+        },
+        "perusahaan": {
+          "id": "PT Global Dinamika Informatika · Jakarta Selatan",
+          "en": "PT Global Dinamika Informatika · South Jakarta"
+        },
+        "poin": {
+          "id": [
+            "Membangun aplikasi web dari depan sampai belakang: Vue, jQuery Kendo UI, dan JavaScript untuk tampilan, ASP.NET Web API dan Entity Framework untuk backend.",
+            "Merancang database di MS SQL Server dan Oracle, dengan struktur yang mengikuti alur proses bisnisnya.",
+            "Menulis skenario uji dan melakukan pengujian manual, supaya masalah ditemukan sebelum aplikasi sampai ke pengguna.",
+            "Pengalaman menulis kode ini saya bawa sampai sekarang: saat menyusun kebutuhan, saya ikut memikirkan cara membangunnya."
+          ],
+          "en": [
+            "Built web applications end to end: Vue, jQuery Kendo UI, and JavaScript for the interface, ASP.NET Web API and Entity Framework for the back end.",
+            "Designed databases in MS SQL Server and Oracle, with structures that follow the business process.",
+            "Wrote test scenarios and ran manual testing, so problems were found before the application reached its users.",
+            "I still rely on this coding experience today: when I write requirements, I also think about how they will be built."
+          ]
+        }
+      }
+    ],
+    "judul_pendidikan": {
+      "id": "Pendidikan",
+      "en": "Education"
+    },
+    "pendidikan": [
+      {
+        "tahun": {
+          "id": "2019 – Juli 2023",
+          "en": "2019 – July 2023"
+        },
+        "judul": {
+          "id": "S1 Sistem Informasi",
+          "en": "Bachelor of Information Systems"
+        },
+        "sekolah": "BINUS University",
+        "teks": {
+          "id": "Saya kuliah sambil bekerja sebagai fullstack developer, dan lulus pada Juli 2023. Materi di kelas tentang sistem dan proses bisnis bisa langsung saya hubungkan dengan aplikasi yang sedang saya kerjakan di kantor.",
+          "en": "I studied while working as a fullstack developer and graduated in July 2023. I could connect what I learned in class about systems and business processes directly to the applications I was building at work."
+        }
+      },
+      {
+        "tahun": {
+          "id": "2015 – 2018",
+          "en": ""
+        },
+        "judul": {
+          "id": "SMK Telkom Malang",
+          "en": ""
+        },
+        "sekolah": "",
+        "teks": {
+          "id": "Sekolah kejuruan di bidang teknologi, tempat saya membangun dasar sebelum mulai bekerja sebagai developer pada Oktober 2018.",
+          "en": "A vocational high school focused on technology, where I built my foundation before starting work as a developer in October 2018."
+        }
+      }
+    ]
+  },
+  "layanan": {
+    "judul": {
+      "id": "Yang biasa saya kerjakan",
+      "en": "What I usually work on"
+    },
+    "item": [
+      {
+        "judul": {
+          "id": "Dokumen kebutuhan",
+          "en": "Requirements documents"
+        },
+        "teks": {
+          "id": "Kebutuhan yang tidak tertulis jelas sering berujung pada aplikasi yang harus dibongkar ulang. Saya menggali kebutuhan bersama pengguna, lalu menuangkannya ke BRD, SRS, user story, dan alur proses. Developer jadi tahu persis apa yang harus dibuat, dan pemilik bisnis tahu apa yang akan mereka terima.",
+          "en": "Unclear requirements often end in an application that has to be reworked. I explore the needs together with users, then turn them into a BRD, SRS, user stories, and process flows. Developers know exactly what to build, and business owners know exactly what they will get."
+        },
+        "tautan": {
+          "id": "",
+          "en": ""
+        },
+        "nama_footer": {
+          "id": "Dokumen kebutuhan",
+          "en": "Requirements documents"
+        }
+      },
+      {
+        "judul": {
+          "id": "Dashboard Power BI",
+          "en": "Power BI dashboards"
+        },
+        "teks": {
+          "id": "Dashboard yang baik menjawab pertanyaan, bukan sekadar menampilkan grafik. Saya mulai dari menetapkan KPI yang memang dibutuhkan, lalu membangun model data dan kalkulasi DAX, dan memvalidasi angkanya dengan data sumber. Setelah itu saya melatih pengguna supaya mereka nyaman membaca dan memakainya sendiri.",
+          "en": "A good dashboard answers questions instead of just showing charts. I start by defining the KPIs you really need, then build the data model and DAX calculations, and validate the numbers against the source data. After that, I train users so they are comfortable reading and using it on their own."
+        },
+        "tautan": {
+          "id": "",
+          "en": ""
+        },
+        "nama_footer": {
+          "id": "Dashboard Power BI",
+          "en": "Power BI dashboards"
+        }
+      },
+      {
+        "judul": {
+          "id": "Mengawal proyek aplikasi",
+          "en": "Seeing application projects through"
+        },
+        "teks": {
+          "id": "Proyek aplikasi melibatkan banyak pihak, dan tiap pihak punya bahasanya sendiri. Saya biasanya jadi penerjemah antara pengguna, developer, dan vendor. Saya mengoordinasikan change request, UAT, dan integrasi antar sistem, sambil memastikan setiap masalah tercatat dan ditindaklanjuti sampai aplikasi siap dipakai.",
+          "en": "Application projects involve many parties, and each one speaks its own language. I am usually the translator between users, developers, and vendors. I coordinate change requests, UAT, and integration between systems, and make sure every issue is recorded and followed up until the application is ready to use."
+        },
+        "tautan": {
+          "id": "",
+          "en": ""
+        },
+        "nama_footer": {
+          "id": "Mengawal proyek aplikasi",
+          "en": "Application projects"
+        }
+      },
+      {
+        "judul": {
+          "id": "Membuat aplikasi web",
+          "en": "Building web applications"
+        },
+        "teks": {
+          "id": "Punya proses yang masih manual atau tersebar di banyak file? Saya bangun aplikasinya secara utuh: tampilan, backend, dan database. Contohnya formulir pengajuan, penjadwalan, persetujuan berjenjang, dashboard, dan laporan. Alurnya mengikuti cara kerja tim Anda, sehingga data terkumpul di satu tempat dan statusnya mudah dipantau.",
+          "en": "Have a process that is still manual or scattered across files? I build the whole application for it: front end, back end, and database. Examples are request forms, scheduling, tiered approvals, dashboards, and reports. The flow follows the way your team works, so data sits in one place and its status is easy to track."
+        },
+        "tautan": {
+          "id": "Ceritakan aplikasi yang Anda butuhkan",
+          "en": "Tell me about the app you need"
+        },
+        "nama_footer": {
+          "id": "Membuat aplikasi web",
+          "en": "Web applications"
+        }
+      }
+    ]
+  },
+  "proyek": {
+    "judul": {
+      "id": "Proyek",
+      "en": "Projects"
+    },
+    "item": [
+      {
+        "tampil": true,
+        "judul": {
+          "id": "Implementasi LabWare LIMS",
+          "en": "LabWare LIMS implementation"
+        },
+        "peran": "Project lead",
+        "warna": "#FFD66B",
+        "ringkas": {
+          "id": "Penerapan Laboratory Information Management System (LIMS) untuk laboratorium PT Vale Indonesia Pomalaa. Tujuannya pengelolaan sampel yang lebih rapi dan data yang bisa ditelusuri, dari sampel diterima sampai hasil ujinya dilaporkan.",
+          "en": "Implementing a Laboratory Information Management System (LIMS) for the laboratory at PT Vale Indonesia Pomalaa. The goal is tidier sample management and data that can be traced, from receiving a sample to reporting its test result."
+        },
+        "masalah": {
+          "id": "",
+          "en": ""
+        },
+        "tugas": {
+          "id": "Memimpin proyek dari awal hingga persiapan go-live. Saya mengoordinasikan tim lab, pihak bisnis, infrastruktur IT, dan vendor supaya semua bergerak dengan rencana yang sama. Saya juga memastikan aplikasi, database, server, dan jaringan siap, mengelola risiko dan isu yang muncul, serta melaporkan progres ke eksekutif.",
+          "en": "Leading the project from the start through go-live preparation. I coordinate the lab team, the business side, IT infrastructure, and the vendor so everyone works from the same plan. I also make sure the application, database, servers, and network are ready, manage risks and issues as they come up, and report progress to executives."
+        },
+        "dihasilkan": {
+          "id": "Rencana dan scope · Risiko dan isu · Laporan eksekutif · Workshop · Pelatihan dan transfer pengetahuan · Persiapan go-live",
+          "en": "Plan and scope · Risks and issues · Executive reporting · Workshops · Training and knowledge transfer · Go-live preparation"
+        },
+        "hasil": {
+          "id": "",
+          "en": ""
+        },
+        "status": {
+          "id": "Sedang dalam implementasi",
+          "en": "Implementation in progress"
+        },
+        "tautan": "",
+        "video": "",
+        "sampul": "",
+        "keterangan_video": {
+          "id": "",
+          "en": ""
+        },
+        "gambar": []
+      },
+      {
+        "tampil": true,
+        "judul": {
+          "id": "Mine PCC Information System: pelaporan dan dashboard",
+          "en": "Mine PCC Information System: reporting and dashboards"
+        },
+        "peran": "Business Analyst",
+        "warna": "#9FD0FF",
+        "ringkas": {
+          "id": "Pengembangan Mine PCC Information System untuk laporan operasional dan dashboard. Data yang tadinya tersebar di banyak file Excel dikumpulkan ke satu database, sehingga laporan dan dashboard memakai sumber yang sama.",
+          "en": "Developing the Mine PCC Information System for operational reports and dashboards. Data that used to be spread across many Excel files is brought into one database, so reports and dashboards draw on the same source."
+        },
+        "masalah": {
+          "id": "",
+          "en": ""
+        },
+        "tugas": {
+          "id": "Jadi penghubung utama antara pengguna dan tim developer. Saya mengadakan workshop untuk menggali kebutuhan, memetakan alur prosesnya, lalu menulis spesifikasi modul dashboard dan laporan. Sebelum dan selama pengembangan, saya memastikan rancangan teknisnya memang menjawab kebutuhan itu, sampai diuji bersama lewat UAT.",
+          "en": "Main link between users and the development team. I ran workshops to explore the requirements, mapped the process flows, and wrote the specs for the dashboard and reporting modules. Before and during development, I checked that the technical design really answered those needs, through to testing it in UAT."
+        },
+        "dihasilkan": {
+          "id": "BRD · Diagram alur proses · Dokumentasi workflow · Mockup · UAT",
+          "en": "BRD · Process flow diagrams · Workflow documentation · Mockups · UAT"
+        },
+        "hasil": {
+          "id": "",
+          "en": ""
+        },
+        "status": {
+          "id": "",
+          "en": ""
+        },
+        "tautan": "",
+        "video": "video/mine-pcc-overview.mp4",
+        "sampul": "video/mine-pcc-poster.jpg",
+        "keterangan_video": {
+          "id": "Video overview, 35 detik, tanpa suara. Tampilan di video adalah ilustrasi.",
+          "en": "Overview video, 35 seconds, no sound, in Indonesian. The screens shown are illustrations."
+        },
+        "gambar": []
+      },
+      {
+        "tampil": true,
+        "judul": {
+          "id": "Fit to Work & Concentration Test",
+          "en": "Fit to Work & Concentration Test"
+        },
+        "peran": "Business Analyst",
+        "warna": "#9FD0FF",
+        "ringkas": {
+          "id": "Aplikasi untuk mendukung kesehatan, keselamatan, dan kesiapan kerja karyawan. Sebelum shift dimulai, karyawan bisa mengecek kesiapannya lebih dulu, termasuk lewat tes konsentrasi.",
+          "en": "An application supporting employee health, safety, and readiness for work. Before a shift starts, employees can check their readiness first, including through a concentration test."
+        },
+        "masalah": {
+          "id": "",
+          "en": ""
+        },
+        "tugas": {
+          "id": "Menelaah proses yang berjalan bersama pengguna, mengusulkan perbaikan, lalu menuangkannya ke BRD, spesifikasi fungsional, dan mockup. Saya mendampingi developer sampai kebutuhan itu benar-benar jadi fitur. Di tahap UAT saya menyiapkan skenario uji, mencatat temuan, dan mengawal perbaikan defect sampai selesai.",
+          "en": "Reviewed the existing process with users, proposed improvements, and turned them into a BRD, functional specs, and mockups. I worked with developers until those requirements really became features. During UAT I prepared the test scenarios, recorded the findings, and followed defect fixes through to completion."
+        },
+        "dihasilkan": {
+          "id": "BRD · Alur proses · Spesifikasi fungsional · Mockup · UAT",
+          "en": "BRD · Process flows · Functional specs · Mockups · UAT"
+        },
+        "hasil": {
+          "id": "",
+          "en": ""
+        },
+        "status": {
+          "id": "",
+          "en": ""
+        },
+        "tautan": "",
+        "video": "video/fit-to-work-overview.mp4",
+        "sampul": "video/fit-to-work-poster.jpg",
+        "keterangan_video": {
+          "id": "Video overview, 40 detik, tanpa suara. Tampilan di video adalah ilustrasi.",
+          "en": "Overview video, 40 seconds, no sound, in Indonesian. The screens shown are illustrations."
+        },
+        "gambar": []
+      },
+      {
+        "tampil": true,
+        "judul": {
+          "id": "PTVI Operational Dashboard, Fase 1",
+          "en": "PTVI Operational Dashboard, Phase 1"
+        },
+        "peran": "Power BI + BA",
+        "warna": "#4EE0BE",
+        "ringkas": {
+          "id": "Dashboard Power BI untuk memantau kinerja operasional PT Vale Indonesia. Data dari berbagai sumber disatukan dalam satu tampilan, sehingga pengguna bisa melihat KPI tanpa membuka laporan satu per satu.",
+          "en": "A Power BI dashboard for monitoring operational performance at PT Vale Indonesia. Data from several sources comes together in one view, so users can see the KPIs without opening reports one by one."
+        },
+        "masalah": {
+          "id": "",
+          "en": ""
+        },
+        "tugas": {
+          "id": "Saya memegang dua peran sekaligus: analis dan developer. Sebagai analis, saya menggali kebutuhan dan menetapkan KPI bersama pengguna. Sebagai developer, saya membangun model data dan DAX, memvalidasi data dari berbagai sumber, dan mengoptimalkan performanya. Setelah go-live, saya melatih dan mendampingi pengguna.",
+          "en": "I held two roles at once: analyst and developer. As the analyst, I gathered requirements and defined the KPIs with users. As the developer, I built the data model and DAX, validated data from several sources, and tuned performance. After go-live, I trained and supported the users."
+        },
+        "dihasilkan": {
+          "id": "Dashboard Power BI · Model data dan DAX · Validasi data · Pelatihan dan dukungan pasca go-live",
+          "en": "Power BI dashboards · Data model and DAX · Data validation · Training and post go-live support"
+        },
+        "hasil": {
+          "id": "",
+          "en": ""
+        },
+        "status": {
+          "id": "",
+          "en": ""
+        },
+        "tautan": "",
+        "video": "",
+        "sampul": "",
+        "keterangan_video": {
+          "id": "",
+          "en": ""
+        },
+        "gambar": []
+      },
+      {
+        "tampil": true,
+        "judul": {
+          "id": "MCU Online: pengajuan dan penjadwalan medical check-up",
+          "en": "MCU Online: medical check-up requests and scheduling"
+        },
+        "peran": "Developer",
+        "warna": "#FFC6BE",
+        "ringkas": {
+          "id": "Aplikasi web untuk karyawan mengajukan medical check-up (MCU), lengkap dengan penjadwalan, persetujuan berjenjang, dashboard, dan laporan. Seluruh prosesnya, dari pengajuan sampai hasil akhir, bisa diikuti di satu aplikasi.",
+          "en": "A web application where employees request a medical check-up (MCU), with scheduling, tiered approval, a dashboard, and reports. The whole process, from request to final result, can be followed in one application."
+        },
+        "masalah": {
+          "id": "",
+          "en": ""
+        },
+        "tugas": {
+          "id": "Mengembangkan aplikasinya dari backend sampai tampilan. Backend memakai clean architecture supaya kodenya mudah dirawat, dan front end memakai Kendo UI untuk Vue. Saya membangun alur pengajuan, penjadwalan, dan matriks approval yang menentukan siapa menyetujui apa, lalu melengkapinya dengan dashboard dan laporan.",
+          "en": "Developed the application from back end to interface. The back end uses clean architecture to keep the code maintainable, and the front end uses Kendo UI for Vue. I built the request flow, scheduling, and the approval matrix that defines who approves what, then completed it with a dashboard and reports."
+        },
+        "dihasilkan": {
+          "id": "Form pengajuan MCU · Penjadwalan · Matriks approval · Dashboard · Laporan",
+          "en": "MCU request form · Scheduling · Approval matrix · Dashboard · Reports"
+        },
+        "hasil": {
+          "id": "",
+          "en": ""
+        },
+        "status": {
+          "id": "",
+          "en": ""
+        },
+        "tautan": "",
+        "video": "video/mcu-online-overview.mp4",
+        "sampul": "video/mcu-online-poster.jpg",
+        "keterangan_video": {
+          "id": "Video overview, 51 detik, tanpa suara. Tampilan di video adalah ilustrasi.",
+          "en": "Overview video, 51 seconds, no sound, in Indonesian. The screens shown are illustrations."
+        },
+        "gambar": []
+      }
+    ]
+  },
+  "cara_kerja": {
+    "judul": {
+      "id": "Dari ide sampai aplikasi dipakai",
+      "en": "From idea to an application in use"
+    },
+    "teks": {
+      "id": "Saya analis yang juga bisa menulis kode. Kebutuhan bisnis dan pembuatan aplikasinya bisa Anda bahas dengan satu orang yang sama, jadi tidak ada maksud yang hilang di tengah jalan. Begini langkahnya.",
+      "en": "I am an analyst who also writes code. You can discuss the business need and the build with the same person, so nothing gets lost along the way. Here is how it goes."
+    },
+    "langkah": [
+      {
+        "judul": {
+          "id": "Ngobrol dulu",
+          "en": "Talk first"
+        },
+        "teks": {
+          "id": "Kita mulai dari masalahnya, bukan dari fiturnya. Saya akan bertanya bagaimana prosesnya berjalan sekarang, siapa yang akan memakai aplikasinya, dan hasil apa yang Anda harapkan. Dari situ kita sepakati apa yang perlu dikerjakan lebih dulu.",
+          "en": "We start with the problem, not the features. I will ask how the process works today, who will use the application, and what result you expect. From there, we agree on what should be done first."
+        }
+      },
+      {
+        "judul": {
+          "id": "Rancang",
+          "en": "Design"
+        },
+        "teks": {
+          "id": "Hasil obrolan tadi saya tulis jadi dokumen kebutuhan yang jelas, lengkap dengan alur proses dan mockup. Anda bisa melihat gambaran aplikasinya dan memberi masukan sebelum kode ditulis, saat perubahan masih mudah dilakukan.",
+          "en": "I turn that conversation into a clear requirements document, complete with process flows and mockups. You can see what the application will look like and give feedback before any code is written, while changes are still easy to make."
+        }
+      },
+      {
+        "judul": {
+          "id": "Bangun dan uji",
+          "en": "Build and test"
+        },
+        "teks": {
+          "id": "Aplikasi dikembangkan berdasarkan rancangan yang sudah disepakati. Setelah itu, pengguna mengujinya langsung dengan skenario UAT yang mirip pekerjaan sehari-hari. Temuan dicatat dan diperbaiki sebelum aplikasi dirilis.",
+          "en": "The application is developed from the design we agreed on. Its users then test it themselves through UAT scenarios that resemble their daily work. Findings are recorded and fixed before the application is released."
+        }
+      },
+      {
+        "judul": {
+          "id": "Rilis dan dampingi",
+          "en": "Launch and support"
+        },
+        "teks": {
+          "id": "Rilis bukan akhir pekerjaan. Saya bantu persiapan go-live dan pelatihan supaya pengguna percaya diri sejak hari pertama. Setelah aplikasi dipakai, saya tetap membantu perbaikan kalau ada yang belum pas.",
+          "en": "Launch is not the end of the work. I help with go-live preparation and training so users feel confident from day one. Once the application is in use, I still help with fixes if something is not quite right."
+        }
+      }
+    ],
+    "judul_alat": {
+      "id": "Yang saya pakai sehari-hari",
+      "en": "What I use day to day"
+    },
+    "alat": [
+      "Microsoft Power BI",
+      "DAX",
+      "Data modeling",
+      "HTML / JavaScript / Vue",
+      "Kendo UI",
+      "ASP.NET",
+      "MS SQL Server",
+      "BRD / SRS",
+      "UAT",
+      "Claude"
+    ]
+  },
+  "kontak": {
+    "judul": {
+      "id": "Punya kebutuhan serupa? Cerita saja.",
+      "en": "Have a similar need? Just tell me."
+    },
+    "teks": {
+      "id": "Tidak perlu brief yang rapi. Kirim garis besarnya, nanti saya balas dengan beberapa pertanyaan dan gambaran cara kerjanya.",
+      "en": "No need for a polished brief. Send the outline, and I will reply with a few questions and an idea of how I would approach it."
+    }
+  },
+  "footer": {
+    "teks": {
+      "id": "Business analyst yang juga menulis kode. Membantu dari dokumen kebutuhan dan dashboard sampai aplikasi web.",
+      "en": "A business analyst who also writes code. I help with requirements documents, dashboards, and web applications."
+    },
+    "hak_cipta": "© 2026 Nabil Rizqi"
+  }
+}
