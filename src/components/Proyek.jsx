@@ -1,5 +1,5 @@
 import useBahasa from '../hooks/useBahasa.js'
-import { ada, nomor } from '../utils/teks.js'
+import { ada, nomor, pecah } from '../utils/teks.js'
 import { tautanAman } from '../utils/tautan.js'
 import DaftarPil from './DaftarPil.jsx'
 import Galeri from './Galeri.jsx'
@@ -7,9 +7,6 @@ import JudulBagian from './JudulBagian.jsx'
 import Muncul from './Muncul.jsx'
 import Tombol from './Tombol.jsx'
 import VideoProyek from './VideoProyek.jsx'
-
-/** "BRD · Mockup · UAT" menjadi daftar */
-const pecah = (teks) => teks.split('·').map((x) => x.trim()).filter(Boolean)
 
 function Rincian({ label, isi, daftar }) {
   const { t } = useBahasa()

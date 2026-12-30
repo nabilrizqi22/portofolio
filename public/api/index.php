@@ -148,7 +148,7 @@ try {
 function simpan(): void {
     $d = kiriman(600000); $k = $d->konten ?? null;
     if (!is_object($k)) jawab(['pesan' => 'Isi tidak valid.'], 400);
-    $wajib = ['umum', 'pembuka', 'angka', 'tentang', 'layanan', 'proyek', 'cara_kerja', 'kontak', 'footer'];
+    $wajib = ['umum', 'pembuka', 'angka', 'tentang', 'layanan', 'pilihan', 'proyek', 'cara_kerja', 'kontak', 'footer'];
     if (array_diff($wajib, array_keys(get_object_vars($k))) || array_diff(array_keys(get_object_vars($k)), $wajib)) jawab(['pesan' => 'Bagian konten tidak lengkap.'], 400);
     $f = KONTEN; $h = fopen(DATA . '/konten.lock', 'c'); if (!$h) throw new RuntimeException('Folder data tidak bisa ditulis.'); flock($h, LOCK_EX);
     $lama = (string)@file_get_contents($f);

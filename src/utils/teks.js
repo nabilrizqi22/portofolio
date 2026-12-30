@@ -7,3 +7,6 @@ export function pilihBahasa(teks, bahasa) {
 }
 
 export const nomor = (i) => String(i + 1).padStart(2, '0')
+
+/** "BRD · Mockup · UAT" menjadi daftar */
+export const pecah = (teks) => teks.split('·').map((x) => x.trim()).filter(Boolean)

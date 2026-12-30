@@ -8,7 +8,7 @@ import Muncul from './Muncul.jsx'
 export default function CaraKerja({ data }) {
   const { t } = useBahasa()
   return (
-    <section id="process" className="bg-mint py-section print:py-8">
+    <section id="process" className="py-section print:py-8">
       <div className="wadah">
         <JudulBagian>{t(data.judul)}</JudulBagian>
         <Muncul as="p" className="mt-3.5 max-w-[640px] text-[#2A4A42]">

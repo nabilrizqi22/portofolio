@@ -1,0 +1,98 @@
+@import 'tailwindcss' source('./');
+
+/* Bagian yang menempel saat digulir. Syaratnya harus sama dengan TANCAP di gerak.js */
+@custom-variant tancap {
+  @media (prefers-reduced-motion: no-preference) and (min-height: 600px) {
+    @slot;
+  }
+}
+
+@custom-variant max-tancap {
+  @media (prefers-reduced-motion: reduce), (max-height: 599.98px) {
+    @slot;
+  }
+}
+
+/* Tema demo ini berdiri sendiri, terpisah dari tema portofolio */
+@theme {
+  --color-tinta: #0b1530;
+  --color-biru: #1f4bff;
+  --color-kabut: #e8edf5;
+  --color-kabel: #ffc21a;
+  --color-langit: #c9dbff;
+
+  --font-sans: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --animate-ayun: ayun 8s ease-in-out infinite;
+  --animate-naik: naik 1.1s cubic-bezier(.16, 1, .3, 1) both;
+  --animate-muncul: muncul 1s ease-out both;
+  --animate-led: led 1.8s steps(2, jump-none) infinite;
+
+  @keyframes ayun { 0%, 100% { transform: translateY(-6px) rotate(-2deg); } 50% { transform: translateY(8px) rotate(2deg); } }
+  @keyframes naik { from { transform: translateY(110%); } }
+  @keyframes muncul { from { opacity: 0; transform: translateY(18px); } }
+  @keyframes led { from { opacity: .15; } }
+}
+
+@layer base {
+  html {
+    /* Tinggi bilah menu di HP. Di layar lebar menunya ada di sisi kiri */
+    scroll-padding-top: 60px;
+    @variant lg {
+      scroll-padding-top: 0;
+    }
+  }
+  body {
+    background: var(--color-kabut);
+    color: var(--color-tinta);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled), summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-biru);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@utility wadah {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 40px);
+}
+/* Huruf judul: Archivo yang dilebarkan */
+@utility judul {
+  font-weight: 800;
+  font-stretch: 118%;
+  letter-spacing: -.028em;
+}
+/* Tepi bawah laptop memudar saat kamera mendekat, supaya tidak terlihat terpotong */
+@utility alas-pudar {
+  --alas: 0%;
+  mask-image: linear-gradient(#000 calc(100% - var(--alas)), transparent);
+}
+/* Kalimat lama yang dicoret kabel kuning. --coret: 0% sampai 100% */
+@utility coret {
+  --coret: 100%;
+  background: linear-gradient(var(--color-kabel) 0 0) 0 58% / var(--coret) .2em no-repeat;
+}
+/* Tombol papan ketik: --sisi adalah warna sisi bawahnya */
+@utility tuts {
+  box-shadow: 0 9px 0 var(--sisi);
+  transition: transform .12s, box-shadow .12s;
+  &:hover {
+    transform: translateY(7px);
+    box-shadow: 0 2px 0 var(--sisi);
+  }
+}

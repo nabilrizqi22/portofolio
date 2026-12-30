@@ -12,7 +12,16 @@ export default defineConfig({
   appType: 'mpa',
   plugins: [react(), tailwindcss(), devApi()],
   build: {
-    rollupOptions: { input: { main: path('./index.html'), admin: path('./admin/index.html') } },
+    rollupOptions: {
+      input: {
+        main: path('./index.html'),
+        admin: path('./admin/index.html'),
+        demoLandingPage: path('./demo/landing-page/index.html'),
+        demoCoffeeShop: path('./demo/coffee-shop/index.html'),
+        demoGlobalDinamika: path('./demo/global-dinamika/index.html'),
+        demoPabrikGula: path('./demo/pabrik-gula/index.html'),
+      },
+    },
   },
   server: {
     port: 5173,

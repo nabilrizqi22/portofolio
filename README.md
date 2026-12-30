@@ -41,11 +41,13 @@ Lupa kata sandi di komputer: hapus `.data/akun.json`, lalu buka `/admin/` lagi. 
 ```
 index.html            halaman portofolio
 admin/index.html      halaman kelola konten
+demo/                 contoh untuk calon pelanggan, satu folder per contoh: landing-page, coffee-shop, global-dinamika, pabrik-gula
 src/
   main.jsx, App.jsx   titik awal portofolio
   components/         bagian halaman: Navbar, Hero, Proyek, Footer, dan lainnya
   hooks/              bahasa, konten, posisi gulir
   utils/              fungsi kecil
+  demo/               kode contoh, dengan tema sendiri dan terpisah dari portofolio. Animasi coffee-shop dan global-dinamika memakai GSAP dan Lenis. Teks contoh company profile ada di isi.js, gambarnya di folder gambar masing-masing
   admin/              login dan formulir kelola konten (susunan formulir di skema.js)
   styles/index.css    Tailwind dan tema: warna, font, ukuran layar
 public/

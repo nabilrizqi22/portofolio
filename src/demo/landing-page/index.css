@@ -1,0 +1,69 @@
+@import 'tailwindcss' source('./');
+
+/* Tema demo ini berdiri sendiri, terpisah dari tema portofolio */
+@theme {
+  --color-malam: #04203c;
+  --color-laut: #062b4f;
+  --color-laguna: #08778c;
+  --color-dangkal: #19b7c4;
+  --color-buih: #e6f8f9;
+  --color-pelampung: #ff5a1f;
+  --color-bara: #c23a08;
+
+  --font-display: 'Gabarito', system-ui, sans-serif;
+  --font-sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --animate-ombang: ombang 5s ease-in-out infinite;
+  --animate-alun: alun 9s ease-in-out infinite alternate;
+  --animate-renang: renang 38s linear infinite;
+
+  @keyframes ombang {
+    0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+    50% { transform: translateY(7px) rotate(2deg); }
+  }
+  @keyframes alun {
+    from { transform: translateX(-18px); }
+    to { transform: translateX(18px); }
+  }
+  @keyframes renang {
+    from { transform: translateX(-20vw); }
+    to { transform: translateX(110vw); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+  }
+  body {
+    overflow-x: hidden;
+    background: var(--color-malam);
+    color: var(--color-laut);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p, li {
+    text-wrap: pretty;
+  }
+  button:not(:disabled), summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-pelampung);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; }
+  }
+}
+
+@utility wadah {
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 40px);
+}

@@ -178,6 +178,7 @@
           "id": "Kebutuhan yang tidak tertulis jelas sering berujung pada aplikasi yang harus dibongkar ulang. Saya menggali kebutuhan bersama pengguna, lalu menuangkannya ke BRD, SRS, user story, dan alur proses. Developer jadi tahu persis apa yang harus dibuat, dan pemilik bisnis tahu apa yang akan mereka terima.",
           "en": "Unclear requirements often end in an application that has to be reworked. I explore the needs together with users, then turn them into a BRD, SRS, user stories, and process flows. Developers know exactly what to build, and business owners know exactly what they will get."
         },
+        "animasi": "dokumen",
         "tautan": {
           "id": "",
           "en": ""
@@ -196,6 +197,7 @@
           "id": "Dashboard yang baik menjawab pertanyaan, bukan sekadar menampilkan grafik. Saya mulai dari menetapkan KPI yang memang dibutuhkan, lalu membangun model data dan kalkulasi DAX, dan memvalidasi angkanya dengan data sumber. Setelah itu saya melatih pengguna supaya mereka nyaman membaca dan memakainya sendiri.",
           "en": "A good dashboard answers questions instead of just showing charts. I start by defining the KPIs you really need, then build the data model and DAX calculations, and validate the numbers against the source data. After that, I train users so they are comfortable reading and using it on their own."
         },
+        "animasi": "dashboard",
         "tautan": {
           "id": "",
           "en": ""
@@ -214,6 +216,7 @@
           "id": "Proyek aplikasi melibatkan banyak pihak, dan tiap pihak punya bahasanya sendiri. Saya biasanya jadi penerjemah antara pengguna, developer, dan vendor. Saya mengoordinasikan change request, UAT, dan integrasi antar sistem, sambil memastikan setiap masalah tercatat dan ditindaklanjuti sampai aplikasi siap dipakai.",
           "en": "Application projects involve many parties, and each one speaks its own language. I am usually the translator between users, developers, and vendors. I coordinate change requests, UAT, and integration between systems, and make sure every issue is recorded and followed up until the application is ready to use."
         },
+        "animasi": "proyek",
         "tautan": {
           "id": "",
           "en": ""
@@ -232,6 +235,7 @@
           "id": "Punya proses yang masih manual atau tersebar di banyak file? Saya bangun aplikasinya secara utuh: tampilan, backend, dan database. Contohnya formulir pengajuan, penjadwalan, persetujuan berjenjang, dashboard, dan laporan. Alurnya mengikuti cara kerja tim Anda, sehingga data terkumpul di satu tempat dan statusnya mudah dipantau.",
           "en": "Have a process that is still manual or scattered across files? I build the whole application for it: front end, back end, and database. Examples are request forms, scheduling, tiered approvals, dashboards, and reports. The flow follows the way your team works, so data sits in one place and its status is easy to track."
         },
+        "animasi": "aplikasi",
         "tautan": {
           "id": "Ceritakan aplikasi yang Anda butuhkan",
           "en": "Tell me about the app you need"
@@ -240,6 +244,185 @@
           "id": "Membuat aplikasi web",
           "en": "Web applications"
         }
+      }
+    ]
+  },
+  "pilihan": {
+    "judul": {
+      "id": "Mau dibuatkan aplikasi apa?",
+      "en": "What would you like built?"
+    },
+    "teks": {
+      "id": "Pilih yang paling mendekati kebutuhan Anda. Kalau tidak ada yang pas, pilih yang terakhir, nanti kita cari tahu bersama.",
+      "en": "Pick the one closest to what you need. If nothing fits, choose the last one and we will work it out together."
+    },
+    "item": [
+      {
+        "nama": {
+          "id": "Landing page",
+          "en": "Landing page"
+        },
+        "cocok": {
+          "id": "Anda ingin mempromosikan satu produk, layanan, atau acara, dan pengunjung langsung diarahkan untuk menghubungi atau mendaftar.",
+          "en": "You want to promote one product, service, or event, and lead visitors straight to contacting you or signing up."
+        },
+        "fitur": {
+          "id": "Satu halaman yang fokus · Penjelasan produk · Testimoni · Tombol WhatsApp · Formulir pendaftaran",
+          "en": "One focused page · Product explanation · Testimonials · WhatsApp button · Sign-up form"
+        },
+        "siapkan": {
+          "id": "Produk yang ditawarkan, foto, dan apa yang Anda ingin pengunjung lakukan.",
+          "en": "What you are offering, photos, and what you want visitors to do."
+        },
+        "demo": [
+          {
+            "nama": {
+              "id": "Coffee shop",
+              "en": "Coffee shop"
+            },
+            "gambar": "gambar/demo-coffee-shop.webp",
+            "tautan": "demo/coffee-shop/"
+          },
+          {
+            "nama": {
+              "id": "Open trip",
+              "en": "Island trip"
+            },
+            "gambar": "gambar/demo-landing-page.webp",
+            "tautan": "demo/landing-page/"
+          }
+        ]
+      },
+      {
+        "nama": {
+          "id": "Company profile",
+          "en": "Company profile"
+        },
+        "cocok": {
+          "id": "Perusahaan Anda butuh website resmi supaya calon klien dan mitra bisa mengenal usaha Anda sebelum bekerja sama.",
+          "en": "Your company needs an official website so potential clients and partners can get to know the business before working with you."
+        },
+        "fitur": {
+          "id": "Tentang perusahaan · Layanan atau produk · Portofolio · Berita · Lokasi dan kontak · Kelola isi sendiri",
+          "en": "About the company · Services or products · Portfolio · News · Location and contact · Edit the content yourself"
+        },
+        "siapkan": {
+          "id": "Logo, profil singkat, daftar layanan, dan foto kegiatan.",
+          "en": "Your logo, a short profile, a list of services, and photos of your work."
+        },
+        "demo": [
+          {
+            "nama": {
+              "id": "IT consultant, penuh animasi",
+              "en": "IT consultant, fully animated"
+            },
+            "gambar": "gambar/demo-global-dinamika.webp",
+            "tautan": "demo/global-dinamika/"
+          },
+          {
+            "nama": {
+              "id": "Pabrik gula, versi simple",
+              "en": "Sugar mill, simple version"
+            },
+            "gambar": "gambar/demo-pabrik-gula.webp",
+            "tautan": "demo/pabrik-gula/"
+          }
+        ]
+      },
+      {
+        "nama": {
+          "id": "Aplikasi inventory",
+          "en": "Inventory application"
+        },
+        "cocok": {
+          "id": "Stok masih dicatat di buku atau Excel, sering selisih, dan sulit tahu barang mana yang hampir habis.",
+          "en": "Stock is still tracked on paper or in Excel, the numbers often do not match, and it is hard to see what is running out."
+        },
+        "fitur": {
+          "id": "Barang masuk dan keluar · Stok per gudang · Peringatan stok menipis · Stock opname · Hak akses · Laporan",
+          "en": "Goods in and out · Stock per warehouse · Low-stock alerts · Stock counts · User access · Reports"
+        },
+        "siapkan": {
+          "id": "Daftar barang, jumlah gudang, dan alur keluar masuk barang yang berjalan sekarang.",
+          "en": "Your item list, number of warehouses, and how goods move in and out today."
+        },
+        "demo": []
+      },
+      {
+        "nama": {
+          "id": "Aplikasi rekam medis",
+          "en": "Medical records application"
+        },
+        "cocok": {
+          "id": "Klinik atau praktik Anda ingin data pasien tersimpan rapi, mudah dicari, dan hanya bisa dibuka oleh yang berhak.",
+          "en": "Your clinic or practice wants patient data kept in order, easy to find, and open only to the right people."
+        },
+        "fitur": {
+          "id": "Pendaftaran dan antrean · Riwayat pasien · Catatan pemeriksaan · Resep · Hak akses · Laporan kunjungan",
+          "en": "Registration and queue · Patient history · Examination notes · Prescriptions · User access · Visit reports"
+        },
+        "siapkan": {
+          "id": "Alur pelayanan dari pendaftaran sampai pasien pulang, contoh formulir yang dipakai, dan siapa saja penggunanya.",
+          "en": "The service flow from registration until the patient leaves, sample forms you use, and who the users are."
+        },
+        "demo": []
+      },
+      {
+        "nama": {
+          "id": "Pengajuan dan persetujuan",
+          "en": "Requests and approvals"
+        },
+        "cocok": {
+          "id": "Pengajuan masih lewat kertas, email, atau chat, sehingga sulit tahu sudah sampai di siapa dan kapan selesai.",
+          "en": "Requests still go through paper, email, or chat, so it is hard to tell who has them and when they will be done."
+        },
+        "fitur": {
+          "id": "Formulir online · Persetujuan berjenjang · Status pengajuan · Penjadwalan · Notifikasi · Laporan",
+          "en": "Online forms · Tiered approval · Request status · Scheduling · Notifications · Reports"
+        },
+        "siapkan": {
+          "id": "Contoh formulir dan urutan siapa yang menyetujui.",
+          "en": "A sample form and the order in which people approve it."
+        },
+        "demo": []
+      },
+      {
+        "nama": {
+          "id": "Dashboard dan laporan",
+          "en": "Dashboards and reports"
+        },
+        "cocok": {
+          "id": "Data sudah ada, tetapi tersebar di banyak file dan laporannya masih disusun manual setiap kali diminta.",
+          "en": "You already have the data, but it sits in many files and reports are put together by hand every time."
+        },
+        "fitur": {
+          "id": "Penggabungan data · KPI · Grafik interaktif · Filter per periode · Pelatihan pengguna",
+          "en": "Combined data · KPIs · Interactive charts · Filters by period · User training"
+        },
+        "siapkan": {
+          "id": "Contoh laporan yang dipakai sekarang dan pertanyaan yang ingin Anda jawab dari data itu.",
+          "en": "A sample of the reports you use now and the questions you want the data to answer."
+        },
+        "demo": []
+      },
+      {
+        "nama": {
+          "id": "Lainnya atau belum yakin",
+          "en": "Something else, or not sure yet"
+        },
+        "cocok": {
+          "id": "Anda tahu ada pekerjaan yang merepotkan, tetapi belum tahu aplikasi seperti apa yang bisa membantu. Itu tidak masalah.",
+          "en": "You know some of the work is a hassle, but not what kind of application would help. That is fine."
+        },
+        "fitur": {
+          "id": "Obrolan awal · Pemetaan proses · Saran solusi · Gambaran tampilan",
+          "en": "First conversation · Process mapping · Suggested solution · Mockup"
+        },
+        "siapkan": {
+          "id": "Cukup ceritakan pekerjaan yang paling menyita waktu dan siapa yang mengerjakannya.",
+          "en": "Just tell me which work takes the most time and who does it."
+        },
+        "demo": []
       }
     ]
   },

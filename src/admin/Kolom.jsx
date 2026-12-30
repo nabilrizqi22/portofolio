@@ -95,6 +95,16 @@ const Warna = ({ nilai, onUbah, idLabel }) => (
   </div>
 )
 
+const Pilih = ({ opsi, nilai, onUbah, idLabel }) => (
+  <div role="group" aria-labelledby={idLabel} className="flex flex-wrap gap-2">
+    {opsi.map(([kode, nama]) => (
+      <button key={kode} type="button" aria-pressed={nilai === kode} onClick={() => onUbah(kode)} className={`min-h-10 rounded-full border px-4 font-medium ${nilai === kode ? 'border-ink bg-ink text-lime' : 'border-ink/30 bg-white'}`}>
+        {nama}
+      </button>
+    ))}
+  </div>
+)
+
 const ISIAN_DUA_BAHASA = { teks2: Teks, paragraf2: Paragraf, baris2: Baris }
 const ISIAN_BIASA = { teks: Teks, baris: Baris, berkas: Berkas }
 
@@ -128,6 +138,7 @@ export default function Kolom({ kolom, nilai, onUbah, onPesan, onGalat }) {
       )}
       {jenis === 'daftar' && <Daftar skema={kolom} data={nilai ?? []} onUbah={onUbah} onPesan={onPesan} onGalat={onGalat} />}
       {jenis === 'warna' && <Warna nilai={nilai} onUbah={onUbah} idLabel={`${id}-label`} />}
+      {jenis === 'pilih' && <Pilih opsi={kolom.opsi} nilai={nilai} onUbah={onUbah} idLabel={`${id}-label`} />}
       {ISIAN_DUA_BAHASA[jenis] && <DuaBahasa isian={ISIAN_DUA_BAHASA[jenis]} nilai={nilai} onUbah={onUbah} idLabel={`${id}-label`} idKet={idKet} />}
       {Isian && <Isian id={id} aria-describedby={idKet} nilai={nilai} onUbah={onUbah} {...(jenis === 'berkas' && { kolom, onPesan, onGalat })} />}
     </div>

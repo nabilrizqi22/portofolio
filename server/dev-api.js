@@ -13,7 +13,7 @@ const JEDA_KUNCI = 15 * 60_000
 const DIAM_MAKS = 30 * 60_000
 const SESI_MAKS = 8 * 3_600_000
 const COOKIE = 'kelola_dev'
-const BAGIAN = ['umum', 'pembuka', 'angka', 'tentang', 'layanan', 'proyek', 'cara_kerja', 'kontak', 'footer']
+const BAGIAN = ['umum', 'pembuka', 'angka', 'tentang', 'layanan', 'pilihan', 'proyek', 'cara_kerja', 'kontak', 'footer']
 
 class Tolak extends Error {
   constructor(kode, pesan) {
